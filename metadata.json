@@ -1,0 +1,6 @@
+{
+  "name": "CodeTrace",
+  "description": "Interactive Python code-execution visualizer for learning programming, debugging, and understanding variables, objects, references, and the call stack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

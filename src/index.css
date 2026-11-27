@@ -1,0 +1,154 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Monaco execution line decorations */
+.codetrace-current-line {
+  background-color: rgba(2, 132, 199, 0.13) !important;
+  box-shadow: inset 3px 0 0 0 #0284c7;
+}
+
+html.dark .codetrace-current-line {
+  background-color: rgba(56, 189, 248, 0.16) !important;
+  box-shadow: inset 3px 0 0 0 #38bdf8;
+}
+
+.codetrace-current-line-error {
+  background-color: rgba(220, 38, 38, 0.12) !important;
+  box-shadow: inset 3px 0 0 0 #dc2626;
+}
+
+html.dark .codetrace-current-line-error {
+  background-color: rgba(248, 113, 113, 0.16) !important;
+  box-shadow: inset 3px 0 0 0 #f87171;
+}
+
+.codetrace-visited-line {
+  background-color: rgba(148, 163, 184, 0.08);
+}
+
+html.dark .codetrace-visited-line {
+  background-color: rgba(148, 163, 184, 0.06);
+}
+
+.codetrace-linked-line {
+  background-color: rgba(14, 165, 233, 0.08);
+  box-shadow: inset 2px 0 0 0 rgba(2, 132, 199, 0.45);
+}
+
+html.dark .codetrace-linked-line {
+  background-color: rgba(56, 189, 248, 0.1);
+  box-shadow: inset 2px 0 0 0 rgba(56, 189, 248, 0.5);
+}
+
+.codetrace-glyph-active {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: 6px;
+  border-radius: 9999px;
+  background-color: #0284c7;
+}
+
+html.dark .codetrace-glyph-active {
+  background-color: #38bdf8;
+}
+
+.codetrace-glyph-error {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: 6px;
+  border-radius: 9999px;
+  background-color: #dc2626;
+}
+
+html.dark .codetrace-glyph-error {
+  background-color: #f87171;
+}
+
+.codetrace-speaking-line {
+  background-color: rgba(16, 185, 129, 0.13) !important;
+  box-shadow: inset 3px 0 0 0 #059669;
+}
+
+html.dark .codetrace-speaking-line {
+  background-color: rgba(52, 211, 153, 0.15) !important;
+  box-shadow: inset 3px 0 0 0 #34d399;
+}
+
+.codetrace-glyph-speaking {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: 6px;
+  border-radius: 9999px;
+  background-color: #059669;
+}
+
+html.dark .codetrace-glyph-speaking {
+  background-color: #34d399;
+}
+
+/* Subtle clean scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
